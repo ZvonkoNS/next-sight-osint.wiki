@@ -7,5 +7,5 @@ Next Sight is a leader in providing cutting-edge intelligence and data analysis 
 Our mission is to deliver innovative, secure, and effective intelligence tools that serve the needs of professionals in cybersecurity, investigations, and data analysis.
 
 === Contact Us ===
-* Website: [https://www.next-sight.com]
+* Website: [[Next Sight](https://www.next-sight.com)]
 * Email: [info@next-sight.com]
