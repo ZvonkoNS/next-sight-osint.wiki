@@ -8,4 +8,4 @@ Our mission is to deliver innovative, secure, and effective intelligence tools t
 
 === Contact Us ===
 * Website: [http://www.next-sight.com www.next-sight.com]
-* Email: [info@next-sight.com info@next-sight.com]
+* Email: [info@next-sight.com]
